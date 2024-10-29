@@ -1,0 +1,9 @@
+<h1> 우리들의 규칙 </h1>
+    <ul>
+        <li><a href="https://check-it.notion.site/bec66868ca314244bd54b782fd21891a?pvs=4"> 💬 그라운드 룰</a> </li>
+        <li><a href="https://check-it.notion.site/Github-b150856bbe0947bbab6dcfd333114ef9?pvs=4"> 📔 Github 컨벤션</a> </li>
+
+<h1> 협업 저장소 </h1>
+    <ul>
+        <li><a href="https://check-it.notion.site/129f6d0576c280cd9845c6c83976f19d?v=99ed9007cff74787b942335fc463ff50&pvs=4"> ✏️ 회의록</a> </li>
+        <li><a href="https://check-it.notion.site/81a5f0d83d934030ba48e7640d97b84e?pvs=4"> ✒️ 데일리 스크럼</a> </li>
