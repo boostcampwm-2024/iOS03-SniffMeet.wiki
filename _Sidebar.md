@@ -14,7 +14,7 @@
 
 <h1> 🛠 작업 공간 </h1>
     <ul>
-        <li><a href=" "> 백로그</a> </li>
+        <li><a href="https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8"> 백로그</a> </li>
         <li><a href=" "> 발표 자료</a> </li>
         <li><a href=" "> 작업 일지</a> </li>
     </ul>
