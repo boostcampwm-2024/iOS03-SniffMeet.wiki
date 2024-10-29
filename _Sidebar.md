@@ -7,7 +7,7 @@
 <h1> 협업 저장소 </h1>
     <ul>
         <li><a href="https://check-it.notion.site/129f6d0576c280cd9845c6c83976f19d?v=99ed9007cff74787b942335fc463ff50&pvs=4"> ✏️ 회의록</a> </li>
-        <li><a href="https://check-it.notion.site/81a5f0d83d934030ba48e7640d97b84e?pvs=4"> ✒️ 데일리 스크럼</a> </li>
+        <li><a href="https://github.com/boostcampwm-2024/iOS03-boostproject/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"> ✒️ 데일리 스크럼</a> </li>
         <li><a href="https://check-it.notion.site/11a7b1b35b054437b10dbb13bcc9cc5f?pvs=4"> 🤓 회고록</a> </li>
         <li><a href=" "> 📁 멘토링 일지</a> </li>
     </ul>
