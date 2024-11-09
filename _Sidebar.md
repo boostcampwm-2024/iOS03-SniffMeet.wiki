@@ -66,8 +66,9 @@
 
 # 🎤 발표 자료
 
-- [HGD팀 기획 발표.pdf](https://prod-files-secure.s3.us-west-2.amazonaws.com/776c7675-16bf-48e0-a079-b244584246c7/6346c85a-ba95-4079-b639-4db7f0ad8a79/HGD%E1%84%90%E1%85%B5%E1%86%B7_%E1%84%80%E1%85%B5%E1%84%92%E1%85%AC%E1%86%A8_%E1%84%87%E1%85%A1%E1%86%AF%E1%84%91%E1%85%AD.pdf)
-- [2주차 데모 발표.pdf](https://prod-files-secure.s3.us-west-2.amazonaws.com/776c7675-16bf-48e0-a079-b244584246c7/926c6fe2-23a6-4413-80bf-8de4a6f43a49/2%E1%84%8C%E1%85%AE%E1%84%8E%E1%85%A1_%E1%84%83%E1%85%A6%E1%84%86%E1%85%A9_%E1%84%87%E1%85%A1%E1%86%AF%E1%84%91%E1%85%AD.pdf)
+- [1주차 팀 기획 발표.pdf](https://github.com/user-attachments/files/17686108/1.pdf)
+- [2주차 데모 발표.pdf](https://github.com/user-attachments/files/17686110/2.pdf)
+
 
 # ⏳ 그룹 회고
 
