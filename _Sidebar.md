@@ -11,6 +11,18 @@
 - [회고록](https://check-it.notion.site/11a7b1b35b054437b10dbb13bcc9cc5f?pvs=4)
 - [멘토링 일지]()
 
+# 💻 기술 공유
+
+### STS
+- 배현진
+    - Multipeer Connectivity & Nearby Interaction
+- 윤지성
+    - CoreData, Persistence
+- 최진원
+    - GitHub Actions 간단소개!
+- 허혜민
+    - Mirror, Keypath, DynamicMemberLookup
+
 # 🛠 작업 공간
 
 - [백로그](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8)
