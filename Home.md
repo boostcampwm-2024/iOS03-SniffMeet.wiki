@@ -1,12 +1,6 @@
 **[📝 백로그](https://docs.google.com/spreadsheets/d/1Ny_Qyth3el1G6RTzKGyQ0OuPHpJwmOEKt5Vbbjd3vBw/edit?gid=0#gid=0)**  
 **[🌠 프로토타입 & 디자인 시스템](https://www.figma.com/design/hqvx1sLktjajEBcT0lGhyd/SniffMeet?node-id=0-1&node-type=canvas&t=YWn2iU4jl7O6yBvU-0)**
 
-## 💬 허거덩 팀 규칙
-
-- [그라운드 룰](https://github.com/boostcampwm-2024/iOS03-boostproject/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [GitHub 컨벤션](https://github.com/boostcampwm-2024/iOS03-boostproject/wiki/Github-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [코딩 컨벤션](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
-
 ## 🗂️ 기록
 
 - [데일리 스크럼](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
