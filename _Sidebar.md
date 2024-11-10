@@ -58,7 +58,7 @@
     - [Fastlane](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Fastlane)
     - [OTA로 배포하기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/OTA%EB%A1%9C-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
 - 최진원
-    - 
+    - [VIPER 아키텍처](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/VIPER-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 - 허혜민
     - 
 
