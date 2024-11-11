@@ -20,6 +20,8 @@
     - [CICD 자동화 관련 회의](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/(11.05.2024)-CICD-%EC%9E%90%EB%8F%99%ED%99%94-%ED%9A%8C%EC%9D%98)
     - [Network DB 모듈 설계 회의](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/(11.06.2024)-Network--DB-%EB%AA%A8%EB%93%88-%EC%84%A4%EA%B3%84-%ED%9A%8C%EC%9D%98)
     - [2주차 발표 자료 회의](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/(11.07.2024)-2%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C-%ED%9A%8C%EC%9D%98)
+- Week 3
+    - [3주차 계획 회의](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/(11.11.2024)-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 
 </details>
 
