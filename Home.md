@@ -50,6 +50,8 @@
 - 허혜민
     - 기술정리
 
+### 트러블 슈팅
+
 # 🎤 발표 자료
 
 - [1주차 팀 기획 발표.pdf](https://github.com/user-attachments/files/17686108/1.pdf)
