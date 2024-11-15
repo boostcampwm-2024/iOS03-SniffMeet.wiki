@@ -1,4 +1,4 @@
-**[📝 백로그](https://docs.google.com/spreadsheets/d/1Ny_Qyth3el1G6RTzKGyQ0OuPHpJwmOEKt5Vbbjd3vBw/edit?gid=0#gid=0)**  
+**[📝 백로그](https://github.com/orgs/boostcampwm-2024/projects/159)**  
 **[🌠 프로토타입 & 디자인 시스템](https://www.figma.com/design/hqvx1sLktjajEBcT0lGhyd/SniffMeet?node-id=0-1&node-type=canvas&t=YWn2iU4jl7O6yBvU-0)**
 
 ## 🗂️ 기록
