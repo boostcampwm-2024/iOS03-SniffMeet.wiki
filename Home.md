@@ -1,7 +1,19 @@
 **[📝 백로그](https://github.com/orgs/boostcampwm-2024/projects/159)**  
 **[🌠 프로토타입 & 디자인 시스템](https://www.figma.com/design/hqvx1sLktjajEBcT0lGhyd/SniffMeet?node-id=0-1&node-type=canvas&t=YWn2iU4jl7O6yBvU-0)**
 
-## 🗂️ 기록
+
+## 📱 현재 배포 기능 (1.1)
+각각 반려견 정보 입력, 기기 연결해 거리 측정 기능 영상입니다.
+
+배포 버전에서는 정보 입력 성공시 메인 화면으로 전환되어 메이트 찾기 버튼 클릭시 기기를 연결하고 거리측정을 시작하는 형태로 연결되어 있습니다.
+
+https://github.com/user-attachments/assets/5d242a9c-5dda-4050-8789-2b25684afe52
+
+https://github.com/user-attachments/assets/36a7c5eb-9b83-4ed7-be78-9f15e3f62106
+
+
+
+# 🗂️ 기록
 
 ### 데일리 스크럼
 - [스크럼 Week1](https://www.notion.so/Week1-23b192831b854b53822344f98029cd33?pvs=21)
@@ -81,6 +93,7 @@
 - [1주차 팀 기획 발표.pdf](https://github.com/user-attachments/files/17686108/1.pdf)
 - [2주차 데모 발표.pdf](https://github.com/user-attachments/files/17686110/2.pdf)
 - [3주차 데모 발표](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
+
 
 # ⏳ 그룹 회고
 
