@@ -26,18 +26,6 @@ MCSession과 함께 사용되어 피어 간 연결을 지원
 기본 제공 클래스
 이를 이용해 초대하고 연결하고 싶은 피어를 제공
 
-## 방식
-
-1. 권한 추가
-info.plist에 권한을 추가한다. 
-- NSLocalNetworkUsageDescription은 카메라 및 마이크 사용과 유사하며 권한 팝업을 표시하기 위한 메시지를 추가하면 된다.
-- NSBonjourServices은 배열 유형으로 Bonjour 전송 프로토콜의 서비스 유형과 전송 유형을 추가한다.
-2. 구현
-MCPeerID, MCNearbyServiceAdvertiser, MCSession 등 기본 속성을 추가한다.
-기본 속성을 기준으로 peerAdvertiser와 peerSession을 설정한다.
-세션 관련 메서드에 엑세스하기 위해 대리자를 설정한다.
-장치 검색을 가능하게 하기 위해 광고를 시작한다.
-
 ## 사용 가능한 기능
 
 - 즉석에서 산책 메이트 형성
