@@ -87,3 +87,7 @@
 - [11.01.2024](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - [11.08.2024](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - [11.15.2024](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
+
+
+---
+마지막 수정일 2024.11.15
