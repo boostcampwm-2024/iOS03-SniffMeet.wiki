@@ -15,7 +15,7 @@ MultipeerConnectivity (MPC)는 일반적으로 최대 **7개의 피어와 연�
 
  즉, 한 피어가 최대 7개의 다른 피어와 동시에 연결을 유지할 수 있으며, 이를 포함하여 총 8개의 피어로 이루어진 네트워크를 형성할 수 있습니다.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/776c7675-16bf-48e0-a079-b244584246c7/dd8b01a2-8a2e-4ba4-be08-4650ddf7a2ca/image.png)
+![MPC1](https://github.com/user-attachments/assets/1872f15c-80b8-49cc-bfa8-9e113cc490a4)
 
 https://blog.nowhere.co.jp/archives/20180921-26051.html
 
@@ -73,7 +73,7 @@ Servicetype이 동일한 기기에 대해서 browsing을 진행합니다.
 
 - **MCBrowserViewController** 객체는 사용자가 주변 피어 중에서 선택하여 세션에 추가할 수 있는 표준 사용자 인터페이스를 제공합니다.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/776c7675-16bf-48e0-a079-b244584246c7/5c865a4f-e92c-4e42-8578-acfa4c86d93b/image.png)
+![MPC2](https://github.com/user-attachments/assets/b6e3b5f7-8949-4d28-b86f-86822b81cfeb)
 
 ---
 
@@ -85,7 +85,7 @@ Servicetype이 동일한 기기에 대해서 browsing을 진행합니다.
 
 1. Before Advertising & Before Browsing 
     
-    ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/776c7675-16bf-48e0-a079-b244584246c7/16c321c7-628f-4c15-8bf5-2d56b4498fa9/image.png)
+    <img width="264" alt="MPC3" src="https://github.com/user-attachments/assets/7042cc02-abe4-4103-8e6d-880be9f109f2">
     
     Advertising과 Browsing을 시작하지 않는 상태입니다. 
     
@@ -93,7 +93,7 @@ Servicetype이 동일한 기기에 대해서 browsing을 진행합니다.
     
 2. Advertising & Browsing 
     
-    ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/776c7675-16bf-48e0-a079-b244584246c7/c9ced3f5-c508-4f8e-b674-50f35e722d59/image.png)
+    <img width="252" alt="MPC4" src="https://github.com/user-attachments/assets/127d77a8-bd42-4460-aea5-31be748a0682">
     
     연결할 기기를 찾기위해서 Advertiser는 연결을 원한다고 주변에 Advertising합니다. 
     
@@ -111,7 +111,7 @@ Servicetype이 동일한 기기에 대해서 browsing을 진행합니다.
 
 1. Invite
     
-    ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/776c7675-16bf-48e0-a079-b244584246c7/abd4eebb-43a2-4a23-b647-a313ca9b5044/image.png)
+    <img width="378" alt="MPC5" src="https://github.com/user-attachments/assets/d9d464a1-0b15-424b-81a8-ead95e7dea3f">
     
     browser는 연결 가능한 기기 중 하나를 선택하여 invite를 보냅니다. 
     
@@ -127,7 +127,7 @@ Servicetype이 동일한 기기에 대해서 browsing을 진행합니다.
 
 1. 초대 수락 
     
-    ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/776c7675-16bf-48e0-a079-b244584246c7/8f53052d-1e0e-43f2-897d-d9e4bd1cae79/image.png)
+    <img width="334" alt="MPC6" src="https://github.com/user-attachments/assets/9b28afb8-68fa-444b-93f2-978ce2c852f4">
     
     초대를 받은 advertiser는 수락 여부를 결정합니다. 
     
@@ -145,7 +145,8 @@ Servicetype이 동일한 기기에 대해서 browsing을 진행합니다.
 
 1. 초대를 수락한다면 마침내 session이 connected 상태가 됩니다. 
     
-    ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/776c7675-16bf-48e0-a079-b244584246c7/6e05320b-a854-435c-81f8-2fbe023880eb/image.png)
+    <img width="326" alt="MPC7" src="https://github.com/user-attachments/assets/e5dbc2d8-9a04-4aaf-81e4-d9abf8a6f4ed">
+
     
     이제 session이 연결된다면 서로 데이터를 주고받을 수 있습니다. 
     
