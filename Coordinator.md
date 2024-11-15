@@ -9,7 +9,8 @@ ViewController 이용한 화면 전환에서 발생하는 여러 문제들을 �
 
 화면 전환 로직을 관리하는 Coordinator 객체를 만들어 ViewController가 아닌 Coordinator가 해당 역할을 수행하도록 하는 구조이다. Coordinator는 앱의 주요 흐름을 컨트롤하며, 각 부분에 따라 여러 Coordinator가 존재할 수 있다.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/776c7675-16bf-48e0-a079-b244584246c7/831bb057-2fe7-4dd4-a9f7-c8639442fc4f/image.png)
+![Coordinator1](https://github.com/user-attachments/assets/d2ab4b06-2031-4936-9e07-c8e4b5e5c14b)
+
 
 ### 특징
 
@@ -41,14 +42,14 @@ ViewController 이용한 화면 전환에서 발생하는 여러 문제들을 �
 
 - 기본 화면 전환
     
-    ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/776c7675-16bf-48e0-a079-b244584246c7/4b7034e3-120d-4e5a-a47a-d9a035cb58a2/a1612798-b0b6-411e-a679-1b8017dad33c.png)
+![Coordinator2](https://github.com/user-attachments/assets/ad94cab7-bb5b-44ec-a1bc-043b595db890)
     
 
 - Coordinator 화면 전환
     
     Coordinator 자체가 화면 전환 객체이기 때문에, 화면끼리의 전환 로직이 필요한 것이 아니라 Coordinator와 연결되어 화면 전환을 요청하기만 하면 된다.
     
-    ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/776c7675-16bf-48e0-a079-b244584246c7/c3de42a1-f388-4cb6-bf58-9d12a0adad03/bb1ed338-f828-4b21-8cc1-f005ac4b629e.png)
+![Coordinator3](https://github.com/user-attachments/assets/b8bb9e7f-8c98-45b0-8ba9-8be69b0b08e9)
     
 
 ### 사용
