@@ -6,7 +6,20 @@
 
 # 🗂️ 기록
 
-- [데일리 스크럼](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+<details>
+    <summary> 데일리 스크럼 </summary>
+
+- [스크럼 Week1](https://www.notion.so/Week1-23b192831b854b53822344f98029cd33?pvs=21)
+- [스크럼 Week2](https://www.notion.so/Week2-fc34c857a85d47fda0b4d18ddc8108ba?pvs=21)
+- [스크럼 Week3](https://www.notion.so/Week3-50e7b835208043e0aeb6e7d27ff47801?pvs=21)
+- [스크럼 Week4](https://www.notion.so/Week4-4040f51588ab487bb24689d9d768c57e?pvs=21)
+- [스크럼 Week5](https://www.notion.so/Week5-9a261c64ba4c407d96c204d28d80c2cc?pvs=21)
+- [스크럼 Week6](https://www.notion.so/Week6-0d7d6cb041e346559ca76086bf4d1f16?pvs=21)
+
+</details>
+
+</br>
+</br>
 
 <details>
     <summary> 회의록 </summary>
