@@ -2,12 +2,12 @@
 **[🌠 프로토타입 & 디자인 시스템](https://www.figma.com/design/hqvx1sLktjajEBcT0lGhyd/SniffMeet?node-id=0-1&node-type=canvas&t=YWn2iU4jl7O6yBvU-0)**
 
 
-## 📱 현재 배포 기능 (1.1)
+## 📱 현재 배포 기능 (1.2)
 각각 반려견 정보 입력, 기기 연결해 거리 측정 기능 영상입니다.
 
 배포 버전에서는 정보 입력 성공시 메인 화면으로 전환되어 메이트 찾기 버튼 클릭시 기기를 연결하고 거리측정을 시작하는 형태로 연결되어 있습니다.
 
-https://github.com/user-attachments/assets/5d242a9c-5dda-4050-8789-2b25684afe52
+https://github.com/user-attachments/assets/a669d7b8-2bc7-432c-a9dc-4210cee41b47
 
 https://github.com/user-attachments/assets/36a7c5eb-9b83-4ed7-be78-9f15e3f62106
 
