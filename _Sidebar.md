@@ -37,6 +37,11 @@
     - [3주차 계획 회의](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/(11.11.2024)-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
     - [VIPER 및 기타 적용 회의](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Builder-%EB%B0%8F-%EA%B8%B0%ED%83%80-%ED%9A%8C%EC%9D%98)
     - [개발 이슈 회의](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%B4%EC%8A%88-%ED%9A%8C%EC%9D%98)
+- Week 4
+    - [4주차 계획 회의](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/4%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
+    - [4주차 주간 회의](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/4%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98)
+    - [4주차 개발 논의 사항](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C-%EB%85%BC%EC%9D%98-%EC%82%AC%ED%95%AD)
+    - [4주차 내용 공유](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/4%EC%A3%BC%EC%B0%A8-%EB%82%B4%EC%9A%A9-%EA%B3%B5%EC%9C%A0)
 
 </details>
 
@@ -75,12 +80,18 @@
 - 배현진
     - [Multipeer Connectivity](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Multipeer-Connectivity)
     - [Nearby Interaction](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Nearby-Interaction)
+    - [MPC & NBI 문제](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/MPC-&-NBI-%EB%AC%B8%EC%A0%9C)
 - 윤지성
     - [Fastlane](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Fastlane)
     - [OTA로 배포하기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/OTA%EB%A1%9C-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
     - [Multipeer Connectivity](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Multipeer-Connectivity-%EC%A0%95%EB%A6%AC)
+    - [MPC & NBI 문제](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/MPC-&-NBI-%EB%AC%B8%EC%A0%9C)
+    - [카드 뷰 만들기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%B9%B4%EB%93%9C-%EB%B7%B0-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+    - [UIPresentationController](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/UIPresentationController)
 - 최진원
     - [VIPER 아키텍처](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/VIPER-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+    - [Supabase 용어](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Supabase-%EC%9A%A9%EC%96%B4)
+    - [Supabase Auth](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Supabase-Auth)
 - 허혜민
     
 
@@ -90,13 +101,14 @@
     <summary> 트러블 슈팅 </summary>
 
 - 배현진
-
+    - [MPC와 NBI](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/MPC%EC%99%80-NBI)
 - 윤지성
     - [VIPER 적용일지](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/VIPER-%EC%A0%81%EC%9A%A9-%EC%9D%BC%EC%A7%80)
 - 최진원
     - [익명 로그인, 익명 키로 데이터베이스 접근하기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%9D%B5%EB%AA%85-%EB%A1%9C%EA%B7%B8%EC%9D%B8,-%EC%9D%B5%EB%AA%85-%ED%82%A4%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%A0%91%EA%B7%BC)
 - 허혜민
     - [URL appendingComponent와 QueryString](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/URL-appendingComponent%EC%99%80-QueryString)
+    - [UserDefaults size error](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/UserDefaults-size-error)
 
 </details>
 
@@ -105,6 +117,7 @@
 - [1주차 팀 기획 발표.pdf](https://github.com/user-attachments/files/17686108/1.pdf)
 - [2주차 데모 발표.pdf](https://github.com/user-attachments/files/17686110/2.pdf)
 - [3주차 데모 발표](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
+- [4주차 데모 발표](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/iOS03-Week4-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C)
 
 
 # ⏳ 그룹 회고
@@ -112,5 +125,6 @@
 - [11.01.2024](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - [11.08.2024](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - [11.15.2024](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
+- [11.22.2024](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 
 </details>
