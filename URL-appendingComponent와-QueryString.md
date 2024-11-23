@@ -20,8 +20,6 @@ https://example.com/user%3Fid=1
 
 ### 해결방법
 
-### 해결방법
-
 1. 문자열로 직접 만들면 된다!
 
 ```swift
