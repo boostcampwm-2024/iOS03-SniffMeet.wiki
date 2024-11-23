@@ -123,7 +123,7 @@ Supabase는 이는 PostgREST를 사용하는 API 레이어를 제공한다. 이�
     
     ```
     https://<project_ref>.supabase.co/rest/v1/
-    -- 우리 주소는: https://rxhekgrmsszvsosfhnlf.supabase.co/rest/v1/
+    -- 우리 주소는: https://hgdhgd.supabase.co/rest/v1/
     ```
     
 - 데이터베이스를 업데이트 하면, 변경 사항이 곧바로 API에 반영된다.
