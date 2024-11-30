@@ -109,7 +109,7 @@ https://github.com/user-attachments/assets/36a7c5eb-9b83-4ed7-be78-9f15e3f62106
 - [2주차 데모 발표.pdf](https://github.com/user-attachments/files/17686110/2.pdf)
 - [3주차 데모 발표](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
 - [4주차 데모 발표](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/iOS03-Week4-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C)
-- [5주차 데모 발표](https://check-it.notion.site/Week5-14cf6d0576c280e19413d89ba6e274ef?pvs=4)
+- [5주차 데모 발표](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/5주차-데모-발표)
 
 
 # ⏳ 그룹 회고
