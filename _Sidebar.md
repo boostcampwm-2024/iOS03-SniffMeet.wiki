@@ -52,6 +52,7 @@
     - [1주차 그룹 멘토링 일지](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
     - [1주차 멘토링 내용 기록](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EB%82%B4%EC%9A%A9-%EA%B8%B0%EB%A1%9D)
     - [3주차 그룹 멘토링 일지](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+    - [5주차 그룹 멘토링 일지](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/5주차-그룹-멘토링-일지)
 
 </details>
 
