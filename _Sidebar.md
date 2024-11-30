@@ -126,5 +126,6 @@
 - [11.08.2024](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - [11.15.2024](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - [11.22.2024](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
+- [11.30.2024](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/5주차-그룹-회고)
 
 </details>
