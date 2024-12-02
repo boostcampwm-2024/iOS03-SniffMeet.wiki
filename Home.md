@@ -1,3 +1,4 @@
+![391451379-c64cdb32-ad35-405e-9776-3bc6be7fb300](https://github.com/user-attachments/assets/a27efad3-e7d8-4882-8bac-1509f3d2aa7c)
 **[📝 백로그](https://github.com/orgs/boostcampwm-2024/projects/159)**  
 **[🌠 프로토타입 & 디자인 시스템](https://www.figma.com/design/hqvx1sLktjajEBcT0lGhyd/SniffMeet?node-id=0-1&node-type=canvas&t=YWn2iU4jl7O6yBvU-0)**
 
