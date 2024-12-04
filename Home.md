@@ -2,7 +2,7 @@
 
 
 
-## 📱 현재 배포 기능 (1.6)
+# 📱 현재 배포 기능 (1.6)
 온보딩 화면으로 기능에 대한 설명을 제공합니다.
 반려견 정보만 기입해 익명 로그인이 가능하고 이후로 메이트 관계를 만들고, 산책 요청을 주고 받을 수 있습니다.
 메이트 관계는 직접 구현한 프로필드랍 방식을 이용해 기기 간 동작을 통해 프로필 카드를 주고 받으면 맺어집니다.
@@ -11,9 +11,8 @@
 // 시연 영상 추가 필요
 
 
----
 
-## **📱** 기능 설명
+# **💡💡** 기능 설명 **💡💡**
 
 ### 익명 로그인 기능
 
@@ -45,16 +44,13 @@ NearbyInteraction + MultipeerConnectivity 이용하여 직접 비슷한 형태�
 
 
 
+ 
 
----
-
-## **📁** 문서
+# **🌈 📁** 문서
 
 | [팀노션](https://www.notion.so/check-it/SniffMeet-129f6d0576c28022a263f6673925113e?pvs=4)  | [Wiki](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki) | [디자인](https://www.figma.com/design/hqvx1sLktjajEBcT0lGhyd/SniffMeet?node-id=0-1&m=dev&t=JhNxpBr3EsmhXR5k-1) | [프로덕트 백로그](https://github.com/orgs/boostcampwm-2024/projects/159) |
 |:-:|:-:|:-:|:-:|
 
-
----
 
 
 > 마지막 수정일 2024.12.04.
