@@ -36,6 +36,15 @@ NearbyInteraction + MultipeerConnectivity 이용하여 직접 비슷한 형태�
 
 ### 산책 요청/수락 기능
 
+| 산책 요청 화면 | 원하는 장소 선택 | 장소와 메세지 입력 후 산책 요청  |
+| --- | --- | --- |
+|<img width="240" alt="스크린샷 2024-11-07 오후 3 18 08" src="https://github.com/user-attachments/assets/84932adc-ca0e-4ceb-a430-197fb3c305fa">  | <img width="240" alt="스크린샷 2024-11-07 오후 3 18 08" src="https://github.com/user-attachments/assets/70c56140-a781-4172-b861-d24edbd53e17"> | <img width="240" alt="스크린샷 2024-11-07 오후 3 18 08" src="https://github.com/user-attachments/assets/afe42792-3289-464e-8578-be74ce427ab6"> |
+
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |. |
+
 
 ### 알림 기능
 
