@@ -58,10 +58,7 @@
 
 # 💻 기술 공유
 
-<details>
-    <summary> 기술 정리 </summary>
-
-
+## 기술 정리
 - 배현진
     - [Core Bluetooth](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Core-Bluetooth)
     - [Coordinator](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Coordinator)
@@ -87,11 +84,7 @@
     - [Combine 맛보기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Combine-%EB%A7%9B%EB%B3%B4%EA%B8%B0)
 
 
-</details>
-
-<details>
-    <summary> 트러블 슈팅 </summary>
-
+## 트러블 슈팅
 - 배현진
     - [MPC와 NBI](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/MPC%EC%99%80-NBI)
 - 윤지성
@@ -101,8 +94,6 @@
 - 허혜민
     - [URL appendingComponent와 QueryString](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/URL-appendingComponent%EC%99%80-QueryString)
     - [UserDefaults size error](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/UserDefaults-size-error)
-
-</details>
 
 # 🎤 발표 자료
 
