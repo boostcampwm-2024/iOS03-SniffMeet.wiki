@@ -4,6 +4,44 @@
 - [GitHub 컨벤션](https://github.com/boostcampwm-2024/iOS03-boostproject/wiki/Github-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [코딩 컨벤션](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
+# 💻 기술 공유
+
+## 기술 정리
+- 배현진
+    - [Core Bluetooth](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Core-Bluetooth)
+    - [Coordinator](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Coordinator)
+    - [이미지 처리](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B2%98%EB%A6%AC) 
+    - [Multipeer Connectivity](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Multipeer-Connectivity)
+    - [Nearby Interaction](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Nearby-Interaction)
+    - [MPC & NBI 문제](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/MPC-&-NBI-%EB%AC%B8%EC%A0%9C)
+- 윤지성
+    - [CoreData, Persistence](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/CoreData,-Persistence)
+    - [VIPER](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/VIPER-%ED%8C%A8%ED%84%B4)
+    - [Fastlane](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Fastlane)
+    - [OTA로 배포하기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/OTA%EB%A1%9C-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
+    - [Multipeer Connectivity](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Multipeer-Connectivity-%EC%A0%95%EB%A6%AC)
+    - [UIPresentationController](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/UIPresentationController)
+- 최진원
+    - [GitHub Actions 간단소개!](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/GitHub-Actions-%EA%B0%84%EB%8B%A8-%EC%86%8C%EA%B0%9C!) 
+    - [Debugging with Xcode LLDB](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Debugging-with-Xcode---LLDB)
+    - [VIPER 아키텍처](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/VIPER-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+    - [Supabase 용어](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Supabase-%EC%9A%A9%EC%96%B4)
+    - [Supabase Auth](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Supabase-Auth)
+- 허혜민
+    - [Mirror, Keypath, DynamicMemberLookup](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Mirror,-Keypath,-DynamicMemberLookUp)
+    - [Combine 맛보기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Combine-%EB%A7%9B%EB%B3%B4%EA%B8%B0)
+
+## 트러블 슈팅
+- 배현진
+    - [MPC와 NBI](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/MPC%EC%99%80-NBI)
+- 윤지성
+    - [VIPER 적용일지](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/VIPER-%EC%A0%81%EC%9A%A9-%EC%9D%BC%EC%A7%80)
+- 최진원
+    - [익명 로그인, 익명 키로 데이터베이스 접근하기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%9D%B5%EB%AA%85-%EB%A1%9C%EA%B7%B8%EC%9D%B8,-%EC%9D%B5%EB%AA%85-%ED%82%A4%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%A0%91%EA%B7%BC)
+- 허혜민
+    - [URL appendingComponent와 QueryString](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/URL-appendingComponent%EC%99%80-QueryString)
+    - [UserDefaults size error](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/UserDefaults-size-error)
+
 # 🗂️ 기록
 
 <details>
@@ -55,45 +93,6 @@
     - [5주차 그룹 멘토링 일지](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/5주차-그룹-멘토링-일지)
 
 </details>
-
-# 💻 기술 공유
-
-## 기술 정리
-- 배현진
-    - [Core Bluetooth](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Core-Bluetooth)
-    - [Coordinator](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Coordinator)
-    - [이미지 처리](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B2%98%EB%A6%AC) 
-    - [Multipeer Connectivity](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Multipeer-Connectivity)
-    - [Nearby Interaction](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Nearby-Interaction)
-    - [MPC & NBI 문제](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/MPC-&-NBI-%EB%AC%B8%EC%A0%9C)
-- 윤지성
-    - [CoreData, Persistence](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/CoreData,-Persistence)
-    - [VIPER](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/VIPER-%ED%8C%A8%ED%84%B4)
-    - [Fastlane](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Fastlane)
-    - [OTA로 배포하기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/OTA%EB%A1%9C-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
-    - [Multipeer Connectivity](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Multipeer-Connectivity-%EC%A0%95%EB%A6%AC)
-    - [UIPresentationController](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/UIPresentationController)
-- 최진원
-    - [GitHub Actions 간단소개!](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/GitHub-Actions-%EA%B0%84%EB%8B%A8-%EC%86%8C%EA%B0%9C!) 
-    - [Debugging with Xcode LLDB](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Debugging-with-Xcode---LLDB)
-    - [VIPER 아키텍처](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/VIPER-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
-    - [Supabase 용어](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Supabase-%EC%9A%A9%EC%96%B4)
-    - [Supabase Auth](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Supabase-Auth)
-- 허혜민
-    - [Mirror, Keypath, DynamicMemberLookup](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Mirror,-Keypath,-DynamicMemberLookUp)
-    - [Combine 맛보기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Combine-%EB%A7%9B%EB%B3%B4%EA%B8%B0)
-
-
-## 트러블 슈팅
-- 배현진
-    - [MPC와 NBI](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/MPC%EC%99%80-NBI)
-- 윤지성
-    - [VIPER 적용일지](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/VIPER-%EC%A0%81%EC%9A%A9-%EC%9D%BC%EC%A7%80)
-- 최진원
-    - [익명 로그인, 익명 키로 데이터베이스 접근하기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%9D%B5%EB%AA%85-%EB%A1%9C%EA%B7%B8%EC%9D%B8,-%EC%9D%B5%EB%AA%85-%ED%82%A4%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%A0%91%EA%B7%BC)
-- 허혜민
-    - [URL appendingComponent와 QueryString](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/URL-appendingComponent%EC%99%80-QueryString)
-    - [UserDefaults size error](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/UserDefaults-size-error)
 
 # 🎤 발표 자료
 
