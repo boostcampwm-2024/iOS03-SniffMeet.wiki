@@ -41,9 +41,9 @@ NearbyInteraction + MultipeerConnectivity 이용하여 직접 비슷한 형태�
 |<img width="240" alt="스크린샷 2024-11-07 오후 3 18 08" src="https://github.com/user-attachments/assets/84932adc-ca0e-4ceb-a430-197fb3c305fa">  | <img width="240" alt="스크린샷 2024-11-07 오후 3 18 08" src="https://github.com/user-attachments/assets/70c56140-a781-4172-b861-d24edbd53e17"> | <img width="240" alt="스크린샷 2024-11-07 오후 3 18 08" src="https://github.com/user-attachments/assets/afe42792-3289-464e-8578-be74ce427ab6"> |
 
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |. |
+| 산책 응답 알림 | 산책 요청 응답 확인 | 수락 혹은 응답 | 제한 시간 초과시 자동 거절 처리 |
+| --- | --- | --- | --- |
+| <img width="240" alt="스크린샷 2024-11-07 오후 3 18 08" src="https://github.com/user-attachments/assets/853cb6a8-ae16-4998-a19a-0ceae433bdb7"> | <img width="240" alt="스크린샷 2024-11-07 오후 3 18 08" src="https://github.com/user-attachments/assets/5fbf5a32-d443-4da1-9116-fc8bd37634f8"> |<img width="240" alt="스크린샷 2024-11-07 오후 3 18 08" src="https://github.com/user-attachments/assets/fd212e42-4bfd-4e6f-8191-b0f4299df08c"> | <img width="240" alt="스크린샷 2024-11-07 오후 3 18 08" src="https://github.com/user-attachments/assets/5b8fe449-abba-4760-af88-354a00f60f2f"> |
 
 
 ### 알림 기능
