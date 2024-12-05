@@ -19,7 +19,28 @@
 
 ## 기술을 포함한 기능 설명💡
 
-### Supabase 서버 통신
+### 1️⃣ Profile Drop 기능 
+NameDrop 형태의 방식으로 기기간 특정 액션에 대한 반응으로 반려견 프로필 카드를 공유할 수 있는 서비스를 제공합니다. 사람이 대면으로 만나 서로의 반려견 프로필을 공유해야합니다. 
+
+따라서 특정 거리와 방향을 판단할 수 있는 NearbyInteraction과 피어 간 데이터 공유를 진행할 수 있는 MultipeerConnectivity 기술을 선택했습니다. 
+
+아래는 동작 방식에 대한 플로우입니다.
+
+<img width="950" alt="스크린샷 2024-11-07 오후 3 18 08" src="https://github.com/user-attachments/assets/0889a8d0-c4b1-4f50-a930-c633ada1140f">
+
+- 기기들은 각각 NISession과 MPCSession을 독립적으로 시작합니다.
+- 각 기기들은 MPCSession을 통해 Advertising / Browsing 작업을 수행합니다. 
+- 기기가 발견된다면 Invite 하고 세션을 연결합니다.
+- NISession은 시작되면 자동으로 기기마다 DiscoveryToken을 생성합니다.
+- DiscoveryToken을 기기끼리 교환하기 위해서 MPCSession을 이용합니다.
+- DiscoveryToken이 정상적으로 교환되면 NISession으로 연결되고 기기의 거리와 방향을 파악할 수 있습니다.
+- 이후, 해당하는 거리와 방향에 있는 기기와 MPCSession을 통해 데이터(프로필 카드)를 교환하게 됩니다.
+- 데이터 교환이 마치면 프로필 공유가 되었다는 데이터를 상대방에게 전달합니다. 
+- 상대방에게 데이터 공유가 되었다는 데이터를 받고 자신도 상대방의 프로필을 받았다면 NI, MPC Session 모두 종료됩니다. 
+
+---------------------------------------
+
+### 2️⃣ Supabase 서버 통신
 SniffMEET은 서버 프로바이더로 Supabase를 선택했습니다.
 
 - 익명 로그인 기능 사용 
@@ -33,24 +54,23 @@ SniffMEET은 서버 프로바이더로 Supabase를 선택했습니다.
   저희 HGD 팀은 third-party 라이브러리를 사용하지 말자는 룰이 있었습니다. 따라서 Supabase SDK 또한 사용하지 않았으며 이에 직접 HTTP REST API로 서버와 통신합니다. 
     
 
-![image](https://github.com/user-attachments/assets/9dbd4890-102e-4d12-a841-5b7f3655737c)
+<img width="950" alt="스크린샷 2024-11-07 오후 3 18 08" src="https://github.com/user-attachments/assets/9dbd4890-102e-4d12-a841-5b7f3655737c">
+
 
 - Supabase Network Layer
-  SniffMEET의 Supabase와의 통신 레이어는 크게 AuthManager, DatabaseManager, StorageManager, SessionManager로 이루어집니다.
-  
-  각 Manager들의 역할은 다음과 같습니다:
+  SniffMEET의 Supabase와의 통신 레이어는 크게 AuthManager, DatabaseManager, StorageManager, SessionManager로 이루어집니다. 각 Manager들의 역할은 다음과 같습니다
   1. AuthManager는 사용자의 인증을 담당합니다. 
 
      서버에 익명 사용자를 등록하고 세션을 받아오며, 앱이 다시 실행되었을 때 세션을 복원하고, 세션이 만료되었을 때 세션을 갱신하는 역할을 합니다.
   2.  DatabaseManager는 서버의 데이터베이스에 접근하는 역할을 담당합니다. 
     
       url, 헤더, 쿼리에 대한 정보를 받고 Supabase 서버와 통신하여 서버의 테이블에 삽입/갱신/요청 작업을 하게 됩니다.
-  3. StorageManager는 서버의 스토리지에 접근하여 프로필 이미지와 같은 비정형 데이터를 업로드/다운로드 하는 역할을 합니다. 
+  3. StorageManager는 서버의 스토리지에 접근하여 비정형 데이터를 업로드/다운로드 하는 역할을 합니다. 
  
       마찬가지로 url, 헤더, 쿼리에 대한 정보를 통해 Supabase 서버와 통신하게 됩니다.
   4. Supabase의 모든 통신 작업은 SessionManager가 관리하는 세션을 통해 이루어집니다. 
 
-      SessionManager는 현재 세션의 만료 시간을 확인하고, 갱신이 필요하면 갱신을 요청하는 역할을 하는 싱글톤 객체입니다.
+      SessionManager는 현재 세션의 만료 시간을 확인하고, 갱신이 필요하면 갱신을 요청하는 역할을 합니다.
 
 - Supabase 유저 인증 과정 
 
@@ -74,26 +94,8 @@ SniffMEET은 서버 프로바이더로 Supabase를 선택했습니다.
 
 ---------------------------------------
 
-### Profile Drop 기능
-NameDrop 형태의 방식으로 기기간 특정 액션에 대한 반응으로 반려견 프로필 카드를 공유할 수 있는 서비스를 제공합니다. 애플에서 공식으로 제공하는 NameDrop API가 없기 때문에
-NearbyInteraction + MultipeerConnectivity 이용하여 직접 비슷한 형태로 구현해보기로 했습니다.
-아래는 동작 방식에 대한 플로우입니다.
 
-![Screenshot 2024-11-14 at 1 48 06 AM](https://github.com/user-attachments/assets/0889a8d0-c4b1-4f50-a930-c633ada1140f)
-
-- 기기들은 각각 NISession과 MPCSession을 독립적으로 시작합니다.
-- 각 기기들은 MPCSession을 통해 Advertising / Browsing 작업을 수행합니다. 
-- 기기가 발견된다면 Invite 하고 세션을 연결합니다.
-- NISession은 시작되면 자동으로 기기마다 DiscoveryToken을 생성합니다.
-- DiscoveryToken을 기기끼리 교환하기 위해서 MPCSession을 이용합니다.
-- DiscoveryToken이 정상적으로 교환되면 NISession으로 연결되고 기기의 거리와 방향을 파악할 수 있습니다.
-- 이후, 해당하는 거리와 방향에 있는 기기와 MPCSession을 통해 데이터(프로필 카드)를 교환하게 됩니다.
-- 두 피어간에 데이터 교환이 마치게 되면 NI, MPC Session 모두 종료됩니다. 
-
----------------------------------------
-
-
-### 산책 요청/수락 기능
+### 3️⃣ 산책 요청/수락 기능
 
 | 산책 요청 화면 | 원하는 장소 선택 | 장소와 메세지 입력 후 산책 요청  |
 | --- | --- | --- |
@@ -115,10 +117,10 @@ NearbyInteraction + MultipeerConnectivity 이용하여 직접 비슷한 형태�
 ---------------------------------------
 
 
-### 알림 기능
+### 4️⃣ 알림 기능
 알림 서버에 산책 요청을 post하면 아래와 같은 플로우로 메이트에게 알림을 전송합니다. 
 
-![image](https://github.com/user-attachments/assets/52b1cb1c-a070-4edd-9ff1-7120068ba91d)
+<img width="950" alt="스크린샷 2024-11-07 오후 3 18 08" src="https://github.com/user-attachments/assets/52b1cb1c-a070-4edd-9ff1-7120068ba91d">
 
 1. receiver의 id 값을 통해 Supabase DB에서 device token을 검색합니다. 
 2. device token을 찾은 경우 notification 테이블에 알림을 추가합니다. 
