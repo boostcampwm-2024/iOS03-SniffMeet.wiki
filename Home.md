@@ -2,7 +2,7 @@
 
 
 
-# 현재 배포(1.6v) 기준 서비스 
+# 현재 배포(1.7v) 기준 서비스 
 
 ## 간략한 기능 설명📱 
 - 온보딩 화면으로 기능에 대한 설명을 제공합니다.
@@ -14,6 +14,14 @@
 - 산책 요청, 수락, 거절에 대한 알림을 받을 수 있습니다. 
 
 ## 시연 영상 🎥
+
+| 온보딩과 로그인 | 메이트 맺기 | 산책 요청  | 정보 수정  |
+| --- | --- | --- | --- |
+|<img width="240" alt="온보딩과로그인" src="https://github.com/user-attachments/assets/55279826-942f-401d-b108-a332122560a1">  | <img width="240" alt="프로필드랍" src="https://github.com/user-attachments/assets/80106690-434f-45f7-9d06-c2564db94b07"> | <img width="240" alt="산책요청" src="https://github.com/user-attachments/assets/da1ef581-7561-45a5-ba07-ebc95a322026"> | <img width="240" alt="정보수정" src="https://github.com/user-attachments/assets/382b1ee8-ba3f-4a9d-8506-14624ea62e93"> |
+
+메이트 맺기 시점의 프로필드랍 동작
+
+![ProfileDrop](https://github.com/user-attachments/assets/8743e395-2d42-4a94-92ca-749bdd324d90)
 
 
 
@@ -139,4 +147,4 @@ SniffMEET은 서버 프로바이더로 Supabase를 선택했습니다.
 
 
 
-> 마지막 수정일 2024.12.04.
+> 마지막 수정일 2024.12.06.
