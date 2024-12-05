@@ -34,7 +34,7 @@
 ## 트러블 슈팅
 - 배현진
     - [MPC와 NBI](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/MPC%EC%99%80-NBI)
-    - [ProfileDrop] (https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/ProfileDrop)
+    - [ProfileDrop](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/ProfileDrop)
 - 윤지성
     - [VIPER 적용일지](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/VIPER-%EC%A0%81%EC%9A%A9-%EC%9D%BC%EC%A7%80)
 - 최진원
