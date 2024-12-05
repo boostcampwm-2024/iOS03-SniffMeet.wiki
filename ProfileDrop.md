@@ -49,23 +49,21 @@ NI 기술은 기기 간 거리와 방향을 측정하는 기술이지만, 기기
 
 ### 중복 연결 문제
 
-startAdvertising으로 기기 존재를 광고하고 startBrowsing으로 기기를 탐색해서 invite를 보내는 과정에서, 양쪽 기기 모두 advertising, browsing, invite를 진행해 양방향 연결 형태로 구현되었고 연결 불안정의 문제가 발생했습니다.
+`startAdvertising`으로 기기 존재를 광고하고 `startBrowsing`으로 기기를 탐색해서 invite를 보내는 과정에서, 양쪽 기기 모두 advertising, browsing, invite를 진행해 양방향 연결 형태로 구현되었고 연결 불안정의 문제가 발생했습니다. `PassthroughSubject` 이용해 invite 받았는지를 파악하고 받은경우 더이상 invite를 보내지 않도록 `stopbrowsing`하여 단방향 연결 상태를 유지하도록 했습니다.
 
-Combine을 사용해 해결했습니다. PassthroughSubject<Bool, Never>() 이용해 invite 받았는지를 파악하고 받은경우 invite를 보내지 않도록 개선해 단방향 연결 상태를 유지하도록 했습니다.
 
 ### 연결성 문제
 
-`PeerConnection connectedHandler (advertiser side) - error [Unable to connect].`
+```
+PeerConnection connectedHandler (advertiser side) - error [Unable to connect].
+PeerConnection connectedHandler remoteServiceName is nil.
+[GCKSession] Not in connected state, so giving up for participant [1C22D602] on channel [0].ll
+```
 
-`PeerConnection connectedHandler remoteServiceName is nil.`
+위와 같은 오류들이 발생하며 `MPCSession`이 Connected 상태가 된 이후 바로 Disconnected되는 상황이 발생했습니다.
 
-`[GCKSession] Not in connected state, so giving up for participant [1C22D602] on channel [0].`
+처음에는 연결 성공이 랜덤으로 발생한다고 생각했지만, 여러가지 환경 통제 방식의 빌드 테스트를 통해 p2p wifi 연결 상태에서만 불안정하고 일반 wifi 연결 상태에서는 연결이 안정적인 것을 발견했습니다. 테스트를 해봐도 코드 상의 문제는 없어 보였고, 동일한 코드에서 와이파이 종류에 따라 연결 상태가 다를 수 없을 것이라 생각해 코드 외적인 부분을 살폈고 문제를 찾을 수 있었습니다. p2p 와이파이 연결을 위해서는 로컬 네트워크 권한이 반드시 필요한데, 초기 셋팅 과정에서 추가한 권한이 PR 충돌 해결과정에서 누락되며 권한조건이 사라진 상태였습니다. 권한 다시 추가하였고 연결 상태가 모두 정상임을 확인할 수 있었습니다.
 
-위와 같은 오류들이 발생하며 Connected 상태 이후로 바로 Disconnected되는 상황이 발생했습니다.
-
-처음에는 연결 성공이 랜덤으로 발생한다고 생각했지만, 여러가지 빌드 테스트(환경통제방식)를 통해 p2p wifi 연결 상태에서만 불안정하고 일반 wifi 연결 상태에서는 연결이 안정적인 것을 발견했습니다. 여러가지 테스트를 해봐도 코드 상의 문제는 없어 보였고, 동일한 코드에서 와이파이 종류에 따라 연결 상태가 다를 수 없을 것이라 생각해 코드 외적인 부분을 살폈고 문제를 찾을 수 있었습니다.
-
-p2p 와이파이 연결을 위해서는 로컬 네트워크 권한이 반드시 필요한데, 초기 셋팅 과정에서 추가한 권한이 PR 충돌 해결과정에서 누락되며 권한조건이 사라진 상태였습니다. 권한 다시 추가하였고 연결 상태가 모두 정상임을 확인할 수 있었습니다.
 
 ### 기기 간 방향 파악 문제
 
@@ -76,6 +74,4 @@ p2p 와이파이 연결을 위해서는 로컬 네트워크 권한이 반드시 
 
 NI 이용해 기기 간 거리와 방향을 측정하는 시점에서 두 기기 중 한 기기에서 방향만 측정이 안되는 상태를 발견했습니다.
 
-동일한 메서드에서 거리와 방향을 측정하게 되는데, 방향만 측정되지 않는다는 점에서 기기 문제를 떠올렸고, 다른 기기와 교차검증을 시도했습니다. 그 결과 1개의 기기에서만 방향이 측정되지 않는것을 확인할 수 있었고, 기기 문제로 결론내렸습니다.
-
-NI를 위해서는 U1칩이 필요한데, 기기에서 그 부분에 문제가 있는 것 같습니다. 하지만 시도해볼 수 있는 기기의 수가 한정적이었기 때문에 100퍼센트의 확신을 할 수는 없는 상태입니다.
+동일한 메서드에서 거리와 방향을 측정하게 되는데, 방향만 측정되지 않는다는 점에서 기기 문제를 떠올렸고, 다른 기기와 교차검증을 시도했습니다. 그 결과 1개의 기기에서만 방향이 측정되지 않는것을 확인할 수 있었고, 기기 문제로 결론내렸습니다. NI를 위해서는 U1칩이 필요한데, 기기에서 그 부분에 문제가 있는 것 같습니다. 하지만 시도해볼 수 있는 기기의 수가 한정적이었기 때문에 100퍼센트의 확신을 할 수는 없는 상태입니다.
