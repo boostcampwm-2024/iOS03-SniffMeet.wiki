@@ -120,7 +120,7 @@ SniffMEET은 서버 프로바이더로 Supabase를 선택했습니다.
 ### 4️⃣ 알림 기능
 알림 서버에 산책 요청을 post하면 아래와 같은 플로우로 메이트에게 알림을 전송합니다. 
 
-<img width="950" alt="스크린샷 2024-11-07 오후 3 18 08" src="https://github.com/user-attachments/assets/52b1cb1c-a070-4edd-9ff1-7120068ba91d">
+<img width="950" alt="스크린샷 2024-11-07 오후 3 18 08" src="https://github.com/user-attachments/assets/7ad2a48f-4a17-4b7e-916e-f240c2c2948e">
 
 1. receiver의 id 값을 통해 Supabase DB에서 device token을 검색합니다. 
 2. device token을 찾은 경우 notification 테이블에 알림을 추가합니다. 
