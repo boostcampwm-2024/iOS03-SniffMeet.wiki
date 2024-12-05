@@ -35,21 +35,42 @@ SniffMEET은 서버 프로바이더로 Supabase를 선택했습니다.
 
 ![image](https://github.com/user-attachments/assets/9dbd4890-102e-4d12-a841-5b7f3655737c)
 
-SniffMEET의 Supabase와의 통신 레이어는 크게 AuthManager, DatabaseManager, StorageManager, SessionManager로 이루어집니다. 각 Manager들의 역할은 다음과 같습니다:
-- AuthManager는 사용자의 인증을 담당합니다. 서버에 익명 사용자를 등록하고 세션을 받아오며, 앱이 다시 실행되었을 때 세션을 복원하고, 세션이 만료되었을 때 세션을 갱신하는 역할을 합니다.
-- DatabaseManager는 서버의 데이터베이스에 접근하는 역할을 담당합니다. url, 헤더, 쿼리에 대한 정보를 받고 Supabase 서버와 통신하여 서버의 테이블에 삽입/갱신/요청 작업을 하게 됩니다.
-- StorageManager는 서버의 스토리지에 접근하여 프로필 이미지와 같은 비정형 데이터를 업로드/다운로드 하는 역할을 합니다. 마찬가지로 url, 헤더, 쿼리에 대한 정보를 통해 Supabase 서버와 통신하게 됩니다.
-- Supabase의 모든 통신 작업은 SessionManager가 관리하는 세션을 통해 이루어집니다. SessionManager는 현재 세션의 만료 시간을 확인하고, 갱신이 필요하면 갱신을 요청하는 역할을 하는 싱글톤 객체입니다.
+- Supabase Network Layer
+  SniffMEET의 Supabase와의 통신 레이어는 크게 AuthManager, DatabaseManager, StorageManager, SessionManager로 이루어집니다.
+  
+  각 Manager들의 역할은 다음과 같습니다:
+  1. AuthManager는 사용자의 인증을 담당합니다. 
 
-Supabase의 유저 인증은 데이터 베이스의 `anon-key`와 유저의 JWT 토큰으로 이루어집니다. 서버에서 세션을 받아와서 활용하는 방법은 유저 생성과 세션 갱신 두 가지가 있는데, 다음과 같은 로직으로 이루어 집니다.
+     서버에 익명 사용자를 등록하고 세션을 받아오며, 앱이 다시 실행되었을 때 세션을 복원하고, 세션이 만료되었을 때 세션을 갱신하는 역할을 합니다.
+  2.  DatabaseManager는 서버의 데이터베이스에 접근하는 역할을 담당합니다. 
+    
+      url, 헤더, 쿼리에 대한 정보를 받고 Supabase 서버와 통신하여 서버의 테이블에 삽입/갱신/요청 작업을 하게 됩니다.
+  3. StorageManager는 서버의 스토리지에 접근하여 프로필 이미지와 같은 비정형 데이터를 업로드/다운로드 하는 역할을 합니다. 
+ 
+      마찬가지로 url, 헤더, 쿼리에 대한 정보를 통해 Supabase 서버와 통신하게 됩니다.
+  4. Supabase의 모든 통신 작업은 SessionManager가 관리하는 세션을 통해 이루어집니다. 
+
+      SessionManager는 현재 세션의 만료 시간을 확인하고, 갱신이 필요하면 갱신을 요청하는 역할을 하는 싱글톤 객체입니다.
+
+- Supabase 유저 인증 과정 
+
+  Supabase의 유저 인증은 데이터 베이스의 `anon-key`와 유저의 JWT 토큰으로 이루어집니다. 
+
+  서버에서 세션을 받아와서 활용하는 방법은 유저 생성과 세션 갱신 두 가지가 있는데, 다음과 같은 로직으로 이루어 집니다.
 
 |익명 로그인|세션 갱신|
 |---|---|
 |<img src = "https://github.com/user-attachments/assets/5048bb84-6c69-46be-8501-7afe53757663" width = "600">|<img src = "https://github.com/user-attachments/assets/66a57e9a-17d8-4402-a597-8f966fc5a128" width = "600">|
+  1. 유저 생성 
+     
+     공개 키인 anon-key를 이용하여 완전 새로운 유저에 대한 세션을 받아오는 작업을 합니다. 
+  
+     서버의 auth 테이블에 새로운 유저가 생성되게 되며, 응답으로 JWT, 리프레시 토큰, 유저 정보와 같이 세션을 구성하는 정보가 오게 됩니다. AuthManager는 이 정보를 이용하여 Session을 만들어 SessionManager에 전달합니다.
+  2. 세션 갱신 
+     
+     Refresh Token을 이용하여 현재 유저의 세션을 갱신하는 작업을 하게 됩니다. 
 
-익명 로그인의 경우에는 공개 키인 anon-key를 이용하여 완전 새로운 유저에 대한 세션을 받아오는 작업을 합니다. 서버의 auth 테이블에 새로운 유저가 생성되게 되며, 응답으로 JWT, 리프레시 토큰, 유저 정보와 같이 세션을 구성하는 정보가 오게 됩니다. AuthManager는 이 정보를 이용하여 Session을 만들어 SessionManager에 전달합니다.
-
-세션 갱신의 경우에는 Refresh Token을 이용하여 현재 유저의 세션을 갱신하는 작업을 하게 됩니다. 서버에 Refresh Token을 이용하여 요청을 하게 되면, 세션이 만료된 유저의 새로운 JWT, 리프레시 토큰, 유저 정보를 갱신받아 올 수 있으며, 익명 로그인과 마찬가지로 AuthManager가 이 정보를 이용하여 Session을 새로 만들어 SessionManager로 전달합니다.
+     서버에 Refresh Token을 이용하여 요청을 하게 되면, 세션이 만료된 유저의 새로운 JWT, 리프레시 토큰, 유저 정보를 갱신받아 올 수 있으며, 익명 로그인과 마찬가지로 AuthManager가 이 정보를 이용하여 Session을 새로 만들어 SessionManager로 전달합니다.
 
 ### Profile Drop 기능
 NameDrop 형태의 방식으로 기기간 특정 액션에 대한 반응으로 반려견 프로필 카드를 공유할 수 있는 서비스를 제공합니다. 애플에서 공식으로 제공하는 NameDrop API가 없기 때문에
