@@ -76,12 +76,18 @@ NearbyInteraction + MultipeerConnectivity 이용하여 직접 비슷한 형태�
   - 제한시간은 1초 마다 감소시키기 위해 `Just`를 이용하여 즉시 첫 값을 발행 후, 1초 마다 publish하면 제한 시간이 초과된 경우에는 자동 거절 처리하도록 구현했습니다. 
 
 ### 알림 기능
+알림 서버에 산책 요청을 post하면 아래와 같은 플로우로 메이트에게 알림을 전송합니다. 
 
+![image](https://github.com/user-attachments/assets/52b1cb1c-a070-4edd-9ff1-7120068ba91d)
 
+1. receiver의 id 값을 통해 Supabase DB에서 device token을 검색합니다. 
+2. device token을 찾은 경우 notification 테이블에 알림을 추가합니다. 
+3. APNs에 알림을 보냅니다. 
 
-
-
-
+메이트가 1분 안에 산책 요청에 대한 응답을 하지 않은 경우 자동으로 서버에서 거절합니다. 
+1. 산책 요청을 받으면 거절하는 Task를 1분 뒤 스케줄에 등록합니다. 
+2. 1분 뒤, 거절 로직 실행 직전 walk_request 테이블을 조회해 요청의 상태가 pending인지 확인합니다. 
+3. 요청의 상태가 pending인 경우 산책 요청 거절 로직을 수행합니다. 
  
 
 # **🌈 📁** 문서
