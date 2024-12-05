@@ -35,7 +35,6 @@
     - [이미지 처리](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B2%98%EB%A6%AC) 
     - [Multipeer Connectivity](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Multipeer-Connectivity)
     - [Nearby Interaction](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Nearby-Interaction)
-    - [MPC & NBI 문제](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/MPC-&-NBI-%EB%AC%B8%EC%A0%9C)
 - 윤지성
     - [CoreData, Persistence](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/CoreData,-Persistence)
     - [VIPER](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/VIPER-%ED%8C%A8%ED%84%B4)
