@@ -49,7 +49,7 @@
 <h3>해결 과정 중 추가적으로 알게 된 부분.</h3>
 
 
-<p><<img width="178" alt="이미지1" src="https://github.com/user-attachments/assets/ab2f9f83-4b04-4d0e-b391-6a0d01c8a44f"></p>
+<p><img width="178" alt="이미지1" src="https://github.com/user-attachments/assets/ab2f9f83-4b04-4d0e-b391-6a0d01c8a44f"></p>
 <p>유저 정보만 따로 서버에 요청할 수는 있지만, 실제로 갱신을 수행했을 때 토큰 뿐만 아니라 세션 전체 내용이 응답으로 오게 되는 것을 알게 됨.</p>
 <p><strong>수정된 복원 로직</strong></p>
 <ol>
@@ -85,7 +85,7 @@ USING (
 </code></pre>
 
 
-<p>![이미지2](https://github.com/user-attachments/assets/133334ef-2470-4694-b064-105cbe413ccf)</p>
+<p><img width="600" alt="이미지1" src="https://github.com/user-attachments/assets/133334ef-2470-4694-b064-105cbe413ccf"></p>
 <p>RLS를 설정한 이후에는 테이블의 데이터를 잘 받아올 수 있었다.</p>
 <p>→ <code>authenticated-role</code>이 <code>anon-role</code>을 포함하지 않는 사실을 알 수 있었다.</p>
 <p>→ RLS에 걸린 것은 응답에 실패한것으로 처리되지 않는다.</p>
