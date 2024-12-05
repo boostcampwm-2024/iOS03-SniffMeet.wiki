@@ -47,9 +47,14 @@
 
 - 최진원
     - [익명 로그인, 익명 키로 데이터베이스 접근하기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%9D%B5%EB%AA%85-%EB%A1%9C%EA%B7%B8%EC%9D%B8,-%EC%9D%B5%EB%AA%85-%ED%82%A4%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%A0%91%EA%B7%BC)
+    - [Supabase 트러블 슈팅](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Supabase-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
+
 - 허혜민
     - [URL appendingComponent와 QueryString](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/URL-appendingComponent%EC%99%80-QueryString)
     - [UserDefaults size error](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/UserDefaults-size-error)
+    - [Vapor로 Push Notification 서버 만들기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Vapor%EB%A1%9C-Push-Notification-%EC%84%9C%EB%B2%84-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+    - [처음 위치 권한을 받아왔을 때 싱크가 맞지 않는 현상 ](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%B2%98%EC%9D%8C-%EC%9C%84%EC%B9%98-%EA%B6%8C%ED%95%9C%EC%9D%84-%EB%B0%9B%EC%95%84%EC%99%94%EC%9D%84-%EB%95%8C-%EC%8B%B1%ED%81%AC%EA%B0%80-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%ED%98%84%EC%83%81)
+
 
 # 🗂️ 기록
 
