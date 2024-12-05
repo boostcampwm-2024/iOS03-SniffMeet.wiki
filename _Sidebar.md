@@ -5,6 +5,28 @@
 - [코딩 컨벤션](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 # 💻 기술 공유
+## 트러블 슈팅
+- 배현진
+    - [ProfileDrop](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/ProfileDrop)
+    - [TextField 제한](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/TextField-%EC%A0%9C%ED%95%9C)
+    - [Subject](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Subject)
+    - [MPC 및 NI 문제](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/MPC-%EB%B0%8F-NBI-%EB%AC%B8%EC%A0%9C)
+- 윤지성
+    - [VIPER 적용일지](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/VIPER-%EC%A0%81%EC%9A%A9-%EC%9D%BC%EC%A7%80)
+    - [카드뷰 만들기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%B9%B4%EB%93%9C-%EB%B7%B0-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+    - [Supabase 우당탕탕 적응기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/supabase-%EC%9A%B0%EB%8B%B9%ED%83%95%ED%83%95-%EC%A0%81%EC%9D%91%EA%B8%B0)
+    - [런치스크린 처럼 생겼지만 세션을 복원해요](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EB%9F%B0%EC%B9%98%EC%8A%A4%ED%81%AC%EB%A6%B0-%EC%B2%98%EB%9F%BC-%EC%83%9D%EA%B2%BC%EC%A7%80%EB%A7%8C-%EC%84%B8%EC%85%98%EC%9D%84-%EB%B3%B5%EC%9B%90%ED%95%B4%EC%9A%94)
+
+- 최진원
+    - [익명 로그인, 익명 키로 데이터베이스 접근하기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%9D%B5%EB%AA%85-%EB%A1%9C%EA%B7%B8%EC%9D%B8,-%EC%9D%B5%EB%AA%85-%ED%82%A4%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%A0%91%EA%B7%BC)
+    - [Supabase 트러블 슈팅](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Supabase-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
+
+- 허혜민
+    - [URL appendingComponent와 QueryString](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/URL-appendingComponent%EC%99%80-QueryString)
+    - [UserDefaults size error](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/UserDefaults-size-error)
+    - [Vapor로 Push Notification 서버 만들기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Vapor%EB%A1%9C-Push-Notification-%EC%84%9C%EB%B2%84-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+    - [처음 위치 권한을 받아왔을 때 싱크가 맞지 않는 현상 ](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%B2%98%EC%9D%8C-%EC%9C%84%EC%B9%98-%EA%B6%8C%ED%95%9C%EC%9D%84-%EB%B0%9B%EC%95%84%EC%99%94%EC%9D%84-%EB%95%8C-%EC%8B%B1%ED%81%AC%EA%B0%80-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%ED%98%84%EC%83%81)
+
 
 ## 기술 정리
 - 배현진
@@ -30,30 +52,6 @@
 - 허혜민
     - [Mirror, Keypath, DynamicMemberLookup](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Mirror,-Keypath,-DynamicMemberLookUp)
     - [Combine 맛보기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Combine-%EB%A7%9B%EB%B3%B4%EA%B8%B0)
-
-## 트러블 슈팅
-- 배현진
-    - [ProfileDrop](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/ProfileDrop)
-    - [TextField 제한](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/TextField-%EC%A0%9C%ED%95%9C)
-    - [Subject](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Subject)
-    - [MPC 및 NI 문제](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/MPC-%EB%B0%8F-NBI-%EB%AC%B8%EC%A0%9C)
-- 윤지성
-    - [VIPER 적용일지](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/VIPER-%EC%A0%81%EC%9A%A9-%EC%9D%BC%EC%A7%80)
-    - [카드뷰 만들기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%B9%B4%EB%93%9C-%EB%B7%B0-%EB%A7%8C%EB%93%A4%EA%B8%B0)
-    - [Supabase 우당탕탕 적응기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/supabase-%EC%9A%B0%EB%8B%B9%ED%83%95%ED%83%95-%EC%A0%81%EC%9D%91%EA%B8%B0)
-    - [런치스크린 처럼 생겼지만 세션을 복원해요](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EB%9F%B0%EC%B9%98%EC%8A%A4%ED%81%AC%EB%A6%B0-%EC%B2%98%EB%9F%BC-%EC%83%9D%EA%B2%BC%EC%A7%80%EB%A7%8C-%EC%84%B8%EC%85%98%EC%9D%84-%EB%B3%B5%EC%9B%90%ED%95%B4%EC%9A%94)
-
-
-
-- 최진원
-    - [익명 로그인, 익명 키로 데이터베이스 접근하기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%9D%B5%EB%AA%85-%EB%A1%9C%EA%B7%B8%EC%9D%B8,-%EC%9D%B5%EB%AA%85-%ED%82%A4%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%A0%91%EA%B7%BC)
-    - [Supabase 트러블 슈팅](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Supabase-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
-
-- 허혜민
-    - [URL appendingComponent와 QueryString](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/URL-appendingComponent%EC%99%80-QueryString)
-    - [UserDefaults size error](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/UserDefaults-size-error)
-    - [Vapor로 Push Notification 서버 만들기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Vapor%EB%A1%9C-Push-Notification-%EC%84%9C%EB%B2%84-%EB%A7%8C%EB%93%A4%EA%B8%B0)
-    - [처음 위치 권한을 받아왔을 때 싱크가 맞지 않는 현상 ](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%B2%98%EC%9D%8C-%EC%9C%84%EC%B9%98-%EA%B6%8C%ED%95%9C%EC%9D%84-%EB%B0%9B%EC%95%84%EC%99%94%EC%9D%84-%EB%95%8C-%EC%8B%B1%ED%81%AC%EA%B0%80-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%ED%98%84%EC%83%81)
 
 
 # 🗂️ 기록
