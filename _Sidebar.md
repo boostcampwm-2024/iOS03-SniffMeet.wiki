@@ -16,6 +16,7 @@
     - [카드뷰 만들기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%B9%B4%EB%93%9C-%EB%B7%B0-%EB%A7%8C%EB%93%A4%EA%B8%B0)
     - [Supabase 우당탕탕 적응기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/supabase-%EC%9A%B0%EB%8B%B9%ED%83%95%ED%83%95-%EC%A0%81%EC%9D%91%EA%B8%B0)
     - [런치스크린 처럼 생겼지만 세션을 복원해요](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EB%9F%B0%EC%B9%98%EC%8A%A4%ED%81%AC%EB%A6%B0-%EC%B2%98%EB%9F%BC-%EC%83%9D%EA%B2%BC%EC%A7%80%EB%A7%8C-%EC%84%B8%EC%85%98%EC%9D%84-%EB%B3%B5%EC%9B%90%ED%95%B4%EC%9A%94)
+    - [MultipeerConnectivity 동시성 테스트: MockMPCSession을 이용한 검증](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/MultipeerConnectivity-%EB%8F%99%EC%8B%9C%EC%84%B1-%ED%85%8C%EC%8A%A4%ED%8A%B8:-MockMPCSession%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EA%B2%80%EC%A6%9D)
 
 - 최진원
     - [익명 로그인, 익명 키로 데이터베이스 접근하기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%9D%B5%EB%AA%85-%EB%A1%9C%EA%B7%B8%EC%9D%B8,-%EC%9D%B5%EB%AA%85-%ED%82%A4%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%A0%91%EA%B7%BC)
