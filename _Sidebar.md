@@ -12,7 +12,7 @@
     - [Subject](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/Subject)
     - [MPC 및 NI 문제](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/MPC-%EB%B0%8F-NBI-%EB%AC%B8%EC%A0%9C)
 - 윤지성
-    - [VIPER 패턴은 어떻게 테스트해야할까?](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/VIPER-%EC%A0%81%EC%9A%A9-%EC%9D%BC%EC%A7%80)
+    - [VIPER 패턴은 어떻게 테스트해야할까?](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/VIPER-%ED%8C%A8%ED%84%B4%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C%3F)
     - [카드뷰 만들기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EC%B9%B4%EB%93%9C-%EB%B7%B0-%EB%A7%8C%EB%93%A4%EA%B8%B0)
     - [Supabase 우당탕탕 적응기](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/supabase-%EC%9A%B0%EB%8B%B9%ED%83%95%ED%83%95-%EC%A0%81%EC%9D%91%EA%B8%B0)
     - [런치스크린 처럼 생겼지만 세션을 복원해요](https://github.com/boostcampwm-2024/iOS03-SniffMeet/wiki/%EB%9F%B0%EC%B9%98%EC%8A%A4%ED%81%AC%EB%A6%B0-%EC%B2%98%EB%9F%BC-%EC%83%9D%EA%B2%BC%EC%A7%80%EB%A7%8C-%EC%84%B8%EC%85%98%EC%9D%84-%EB%B3%B5%EC%9B%90%ED%95%B4%EC%9A%94)
